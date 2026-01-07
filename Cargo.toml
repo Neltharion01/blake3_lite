@@ -1,0 +1,11 @@
+[package]
+name = "blake3_lite"
+version = "0.1.0"
+edition = "2024"
+
+authors = ["BLAKE3 authors"]
+license = "CC0-1.0 OR Apache-2.0 OR Apache-2.0 WITH LLVM-exception"
+description = "Reference implementation of the BLAKE3 hash function"
+readme = "README.md"
+repository = "https://github.com/Neltharion01/blake3_lite"
+keywords = ["blake3"]
