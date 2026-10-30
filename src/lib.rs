@@ -17,6 +17,8 @@
 //! assert_eq!(hash, extended_hash[..32]);
 //! ```
 
+#![no_std]
+
 use core::cmp::min;
 
 const OUT_LEN: usize = 32;
